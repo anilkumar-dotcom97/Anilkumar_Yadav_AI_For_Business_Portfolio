@@ -27,4 +27,4 @@ Generative AI tools were utilized during these projects as a supplementary codin
 - Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks:<br>
-- https://docs.google.com/document/d/1LWM_SJJiTZZPw9GXnazhi4p1sARxD318/edit?usp=sharing&ouid=104334906940830164042&rtpof=true&sd=true<br>
+- https://drive.google.com/drive/folders/1_tHNmaEXAGj94TPfz7hknvyT0YK3ZjHz?usp=sharing<br>
